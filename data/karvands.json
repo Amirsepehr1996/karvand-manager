@@ -1,0 +1,100 @@
+{
+    "bootcamp": {},
+    "karvands": [
+        {
+            "id": 1,
+            "full_name": "amirsepehr shamloo",
+            "email": "sepi1996@gmail.com",
+            "city": "tehran",
+            "education": {
+                "degree": "master",
+                "field": "computer engineering"
+            },
+            "skills": [
+                {
+                    "name": "python",
+                    "level": "beginner",
+                    "score": 45
+                },
+                {
+                    "name": "java",
+                    "level": "intermediate",
+                    "score": 64
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "full_name": "negin shamloo",
+            "email": "negin@yahoo.com",
+            "city": "karaj",
+            "education": {
+                "degree": "bachelor",
+                "field": "genetic"
+            },
+            "skills": [
+                {
+                    "name": "data science",
+                    "level": "advanced",
+                    "score": 85
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "full_name": "anita ghadezadeh",
+            "email": "ani69@gmail.com",
+            "city": "sardasht",
+            "education": {
+                "degree": "master",
+                "field": "biotech"
+            },
+            "skills": [
+                {
+                    "name": "git",
+                    "level": "intermediate",
+                    "score": 60
+                },
+                {
+                    "name": "english",
+                    "level": "advanced",
+                    "score": 90
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "full_name": "sara ahmadi",
+            "email": "s.ahmadi@gmail.com",
+            "city": "tabriz",
+            "education": {
+                "degree": "bachelor",
+                "field": "mathematics"
+            },
+            "skills": [
+                {
+                    "name": "linear algebra",
+                    "level": "intermediate",
+                    "score": 80
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "full_name": "jamshid",
+            "email": "kabiri",
+            "city": "amol",
+            "education": {
+                "degree": "diploma",
+                "field": "ensani"
+            },
+            "skills": [
+                {
+                    "name": "typing",
+                    "level": "advanced",
+                    "score": 96
+                }
+            ]
+        }
+    ]
+}

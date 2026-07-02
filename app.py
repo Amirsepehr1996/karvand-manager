@@ -117,7 +117,7 @@ def search_by_id():
     data = load_data()
     id_to_search = input("Please Enter the ID: ")
     if not id_to_search.isdigit():
-        print ("ID is INVALID")
+        print ("ID is not valid")
         return
     else:
         id_to_search = int(id_to_search)

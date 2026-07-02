@@ -23,8 +23,8 @@ def file_and_folder_initilizer():
 
 def load_data():
     try:
-        with open (Data_File, "r") as f:
-            data = json.load(f)
+        with open (Data_File, "r") as file:
+            data = json.load(file)
             return data
     except:
         data = {"bootcamp": {}, "karvands": []}
@@ -117,7 +117,7 @@ def search_by_id():
     data = load_data()
     id_to_search = input("Please Enter the ID: ")
     if not id_to_search.isdigit():
-        print ("ID is not Valid")
+        print ("ID is INVALID")
         return
     else:
         id_to_search = int(id_to_search)

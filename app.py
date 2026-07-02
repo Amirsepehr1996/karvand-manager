@@ -123,7 +123,6 @@ def search_by_id():
         id_to_search = int(id_to_search)
         for karvand in data["karvands"]:
             if id_to_search == karvand["id"]:
-                # FIX: was returning silently before, never printed the found karvand
                 print("ID:", karvand["id"])
                 print("Name:", karvand["full_name"])
                 print("Email:", karvand["email"])

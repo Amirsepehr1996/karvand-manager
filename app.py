@@ -204,16 +204,17 @@ def remove_karvand():
 
 def report_generator():
     data = load_data()
+    # fake change
 
     total_karvands_number = len(data["karvands"])
 
-    cities = []
+    karvand_cities = []
     total_skills_number = 0
     total_score = 0
     unique_skills = []
 
     for karvand in data["karvands"]:
-        cities.append(karvand["city"])
+        karvand_cities.append(karvand["city"])
 
         for s in karvand["skills"]:
             total_skills_number += 1
@@ -222,7 +223,7 @@ def report_generator():
             if s["name"] not in unique_skills:
                 unique_skills.append(s["name"])
 
-    unique_cities = list(set(cities))
+    unique_cities = list(set(karvand_cities))
 
     if total_skills_number == 0:
         score_average = 0

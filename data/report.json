@@ -1,0 +1,19 @@
+{
+    "total_karvands": 4,
+    "total_skills": 6,
+    "average_skill_score": 72.5,
+    "cities": [
+        "tabriz",
+        "sardasht",
+        "kashmar",
+        "amol"
+    ],
+    "unique_skills": [
+        "python",
+        "java",
+        "git",
+        "english",
+        "linear algebra",
+        "typing"
+    ]
+}

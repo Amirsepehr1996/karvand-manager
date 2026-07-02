@@ -4,11 +4,11 @@
         {
             "id": 1,
             "full_name": "amirsepehr shamloo",
-            "email": "sepi1996@gmail.com",
-            "city": "tehran",
+            "email": "sepehr@yahooo.com",
+            "city": "kashmar",
             "education": {
-                "degree": "master",
-                "field": "computer engineering"
+                "degree": "bachelor",
+                "field": "electrical"
             },
             "skills": [
                 {
@@ -20,23 +20,6 @@
                     "name": "java",
                     "level": "intermediate",
                     "score": 64
-                }
-            ]
-        },
-        {
-            "id": 2,
-            "full_name": "negin shamloo",
-            "email": "negin@yahoo.com",
-            "city": "karaj",
-            "education": {
-                "degree": "bachelor",
-                "field": "genetic"
-            },
-            "skills": [
-                {
-                    "name": "data science",
-                    "level": "advanced",
-                    "score": 85
                 }
             ]
         },

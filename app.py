@@ -255,7 +255,7 @@ def main():
         print("\n1. Add")
         print("2. Show all")
         print("3. Search by ID")
-        print("4. Search by Skill")  # FIX: search_by_skill() was defined but never in the menu before
+        print("4. Search by Skill")  
         print("5. Edit")
         print("6. Delete")
         print("7. Report")
